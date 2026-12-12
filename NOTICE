@@ -1,0 +1,9 @@
+Momo-Hardware: Koreva eG / elbe3D, Steffen Huntscha, 2026. Apache License 2.0.
+
+Based on Open Duck Mini v2 by Antoine Pirrone (https://github.com/apirrone/Open_Duck_Mini), Apache License 2.0.
+
+Unchanged from the original (stl/paket0_probeteil, stl/paket1_original): roll_to_pitch, trunk_bottom, neck sheets, foot parts,
+roll_motor parts, knee_to_ankle sheets, leg_spacer.
+Modified from the original: body_middle_bottom (lower shell), deckel_mod (body_middle_top), trunk_top_mod (trunk_top),
+front_hohl (body_front), head_roll_mount, head_yaw_to_roll_momo_v5.
+All other parts are new designs for Momo.
