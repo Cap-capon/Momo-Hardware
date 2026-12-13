@@ -18,8 +18,8 @@ Alles auf einmal: **Code → Download ZIP**. Einzelne Teile öffnest du im Ordne
 | Ordner | Inhalt |
 |---|---|
 | `bambu_projekte/` | fertige Platten für Bambu Studio, je Paket ein Projekt; `Momo_alle_Teile.3mf` enthält alle Platten |
-| `stl/` | 90 STL-Dateien nach Paketen, die Zahl vorn im Namen ist die Stückzahl (`4x_leg_spacer.stl` also viermal drucken) |
-| `step/` | 73 STEP-Dateien unserer eigenen und geänderten Teile zum Weiterkonstruieren |
+| `stl/` | 95 STL-Dateien nach Paketen, die Zahl vorn im Namen ist die Stückzahl (`4x_leg_spacer.stl` also viermal drucken) |
+| `step/` | 78 STEP-Dateien unserer eigenen und geänderten Teile zum Weiterkonstruieren |
 | `alternativ/` | filigrane Variante vom Elektronikfach im Unterarm |
 
 Aufbauanleitung (Deutsch und Englisch), Anschlussbuch und Teileliste liegen im Repo
@@ -42,6 +42,25 @@ Aufbauanleitung (Deutsch und Englisch), Anschlussbuch und Teileliste liegen im R
 | 4 Kopf | Kopfschale, Deckel, Bodenplatte, Schallwände, Antennen, Blende | PETG-GF weiß, PETG-CF, Antennenkugeln TPU |
 | 5 Schwarze Teile | Schulterjoch, Front mit Akkufach, Jetson-Rahmen, Hände, Finger | PETG-CF schwarz |
 | 6 Prüfstand | Halter und Pendelarme zum Messen der Servos (optional) | PETG |
+| 7 Ständer | Boden, Vorderfuß, Säule, Sattel, drei Distanzplatten | PETG |
+
+## Der Ständer
+
+<p align="center">
+  <img src="bilder/staender_mit_momo.jpg" alt="Momo auf dem Ständer, die Füße hängen frei / Momo on the stand, feet off the ground" width="48%">
+  <img src="bilder/staender_teile.jpg" alt="Die Teile vom Ständer / Parts of the stand" width="48%">
+</p>
+
+Ohne Strom sackt Momo zusammen. Auf dem Ständer liegt er mit Bauch und Rucksack auf, die Beine hängen frei, und die Füße sind 45 mm über
+dem Boden. So lassen sich die Servos einlernen und Bewegungen testen. Die Ladebuchse bleibt frei. Ausgelegt ist er für Momos knapp 5 kg,
+einen Belastungstest gibt es noch nicht.
+
+- Druck: PETG, 4 Wände, 20 % Gyroid, keine Stützen. Der Boden ist 248 × 240 mm groß, die Säule 246 mm hoch.
+- Schrauben M3: 10 × 14 mm und 2 × 8 mm, dazu 12 Gewindeeinsätze M3 (Ø 4,0 × 5,7 mm) und 6 Gummifüße Ø 12 mm.
+- Einsätze: 6 hinten in den Sattel, 4 von unten in die Säule, 2 von unten in den Vorderfuß.
+- Zusammenbau: Vorderfuß von unten an den Boden (2 × M3 × 8), Säule von unten auf den Boden (4 × M3 × 14), Sattel von hinten durch die
+  Säule (6 × M3 × 14), zuletzt die Gummifüße. Momo von vorn auf den Sattel setzen.
+- Jede Distanzplatte zwischen Boden und Säule hebt Momo um 10 mm. Die vier Schrauben dort sind dann 25, 35 oder 45 mm lang.
 
 ## Drucken
 
@@ -55,8 +74,8 @@ Aufbauanleitung (Deutsch und Englisch), Anschlussbuch und Teileliste liegen im R
 ## Was am Original geändert wurde
 
 Geändert sind Unterschale, Bauchdeckel, Rahmen oben, Front, Kopf-Roll-Halter und der Ring `head_yaw_to_roll`. Der Hals-Bügel ersetzt
-`head_pitch_to_yaw`, schlankere Abdeckungen ersetzen `left_cache` und `right_cache`. Arme, Kopf, Rucksack, Schulterjoch und
-Prüfstand sind neu. Die übrigen Teile von Paket 1 sind unverändert, ihre Quelldateien liegen beim
+`head_pitch_to_yaw`, schlankere Abdeckungen ersetzen `left_cache` und `right_cache`. Arme, Kopf, Rucksack, Schulterjoch,
+Prüfstand und Ständer sind neu. Die übrigen Teile von Paket 1 sind unverändert, ihre Quelldateien liegen beim
 [Original](https://github.com/apirrone/Open_Duck_Mini). Für Hals-Bügel v5 und Ring v5 gibt es bisher nur STL.
 
 ## Lizenz
@@ -242,8 +261,8 @@ Everything at once: **Code → Download ZIP**. For single parts, open the `stl/`
 | Folder | Contents |
 |---|---|
 | `bambu_projekte/` | ready-made plates for Bambu Studio, one project per package; `Momo_alle_Teile.3mf` has all plates |
-| `stl/` | 90 STL files by package, the number in front is the quantity (print `4x_leg_spacer.stl` four times) |
-| `step/` | 73 STEP files of our own and modified parts |
+| `stl/` | 95 STL files by package, the number in front is the quantity (print `4x_leg_spacer.stl` four times) |
+| `step/` | 78 STEP files of our own and modified parts |
 | `alternativ/` | a lighter version of the electronics bay in the forearm |
 
 Assembly guide (English and German), wiring book (German) and parts list are in
@@ -261,7 +280,21 @@ Pictures of all parts are in the German section above.
 | 3 Body | belly cover, upper frame, neck bracket, battery holder, backpack | PETG-GF white, PETG blue, TPU e-stop |
 | 4 Head | head shell, lid, base plate, baffles, antennas, bezel | PETG-GF white, PETG-CF, TPU antenna balls |
 | 5 Black parts | shoulder yoke, front with battery bay, Jetson frame, hands, fingers | PETG-CF black |
-| 6 Test stand | holders and pendulum arms for measuring the servos (optional) | PETG |
+| 6 Servo test rig | holders and pendulum arms for measuring the servos (optional) | PETG |
+| 7 Robot stand | base, front foot, column, saddle, three spacer plates | PETG |
+
+### The robot stand
+
+Without power, Momo collapses. On the stand he rests on his belly and backpack, his legs hang free and his feet are 45 mm off the ground,
+so you can calibrate the servos and try out movements. The charging port stays accessible. It is designed for Momo's weight of just under
+5 kg, but we have not load-tested it yet.
+
+- Printing: PETG, 4 walls, 20 % gyroid, no supports. The base is 248 × 240 mm, the column is 246 mm tall.
+- M3 screws: 10 × 14 mm and 2 × 8 mm, plus 12 M3 heat-set inserts (Ø 4.0 × 5.7 mm) and 6 rubber feet, Ø 12 mm.
+- Inserts: 6 into the back of the saddle, 4 into the column from below, 2 into the front foot from below.
+- Assembly: front foot to base from below (2 × M3 × 8), column to base from below (4 × M3 × 14), saddle from behind through the column
+  (6 × M3 × 14), then the rubber feet. Place Momo on the saddle from the front.
+- Each spacer plate between base and column raises Momo by 10 mm. The four screws there then need to be 25, 35 or 45 mm long.
 
 ### Printing
 
@@ -275,7 +308,8 @@ Pictures of all parts are in the German section above.
 ### Changes to the original
 
 Modified: lower shell, belly cover, upper frame, front, head roll mount and the ring `head_yaw_to_roll`. The neck bracket replaces
-`head_pitch_to_yaw`, slimmer covers replace `left_cache` and `right_cache`. Arms, head, backpack, shoulder yoke and test stand are new.
+`head_pitch_to_yaw`, slimmer covers replace `left_cache` and `right_cache`. Arms, head, backpack, shoulder yoke, servo test rig and robot
+stand are new.
 The other parts of package 1 are unchanged, their source files are in the
 [original repo](https://github.com/apirrone/Open_Duck_Mini). Neck bracket v5 and ring v5 are STL only so far.
 
