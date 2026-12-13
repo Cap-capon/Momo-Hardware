@@ -3,7 +3,7 @@
 **Deutsch** · [English](#english) (English version below)
 
 Hier liegen die Druckdateien von Momo, einem zweibeinigen Roboter auf Basis von
-[Open Duck Mini v2](https://github.com/apirrone/Open_Duck_Mini). Es sind dieselben Teile wie auf MakerWorld (Link folgt), dazu STEP-Dateien
+[Open Duck Mini v2](https://github.com/apirrone/Open_Duck_Mini). Es sind dieselben Teile wie auf MakerWorld ([Link](https://makerworld.com/de/models/3805812)), dazu STEP-Dateien
 für alle, die etwas ändern wollen.
 
 <p align="center">
@@ -81,12 +81,16 @@ Hören, Verstehen, Sprechen, Sehen und Gedächtnis laufen auf dem Roboter, ohne 
 | [Momo-Spine](https://github.com/Cap-capon/Momo-Spine) | Rückenmark auf dem Raspberry Pi: Laufen, Gleichgewicht, Reflexe, Leitung zum Jetson |
 | [Momo-Hardware](https://github.com/Cap-capon/Momo-Hardware) | Druckdateien: STL, Bambu-Studio-Projekte und STEP-Dateien |
 
-Die Druckdateien liegen auch auf MakerWorld (Link folgt).
+Die Druckdateien liegen auch auf MakerWorld ([Link](https://makerworld.com/de/models/3805812)).
 
 ### Videos
 
 <p align="center">
   <a href="https://youtu.be/IfxdehQvkIY"><img src="bilder/video_laufen_lernen.jpg" alt="Video: My robot learns to walk in Unreal Engine first" width="70%"></a>
+</p>
+<p align="center">
+  <a href="https://youtu.be/sEM6cMlf3gU"><img src="bilder/video_training.jpg" alt="Video: My robot fell 176 times in one night, this is how he learns to walk" width="45%"></a>
+  <a href="https://youtu.be/ZptQTxMdi90"><img src="bilder/video_trainingsraum.jpg" alt="Video: 3 centimeters are too high for my robot, now he has a training room" width="45%"></a>
 </p>
 <p align="center">
   <a href="https://youtube.com/shorts/BzE-x8MvPJA"><img src="bilder/short_fusion.jpg" alt="Short: From sketch to real robot" width="22%"></a>
@@ -227,7 +231,7 @@ Entwickelt von Steffen Huntscha (Koreva eG, Magdeburg), gedruckt bei elbe3D.
 ## Momo-Hardware (English)
 
 These are the print files for Momo, a bipedal robot based on [Open Duck Mini v2](https://github.com/apirrone/Open_Duck_Mini). They are
-the same parts as on MakerWorld (link follows), plus STEP files for anyone who wants to change something.
+the same parts as on MakerWorld ([link](https://makerworld.com/de/models/3805812)), plus STEP files for anyone who wants to change something.
 
 ### Download
 
@@ -291,12 +295,16 @@ run on the robot, without cloud.
 | [Momo-Spine](https://github.com/Cap-capon/Momo-Spine) | Spinal cord on the Raspberry Pi: walking, balance, reflexes, link to the Jetson |
 | [Momo-Hardware](https://github.com/Cap-capon/Momo-Hardware) | Print files: STL, Bambu Studio projects and STEP files |
 
-The print files are also on MakerWorld (link follows).
+The print files are also on MakerWorld ([link](https://makerworld.com/de/models/3805812)).
 
 ### Videos
 
 <p align="center">
   <a href="https://youtu.be/IfxdehQvkIY"><img src="bilder/video_laufen_lernen.jpg" alt="Video: My robot learns to walk in Unreal Engine first" width="70%"></a>
+</p>
+<p align="center">
+  <a href="https://youtu.be/sEM6cMlf3gU"><img src="bilder/video_training.jpg" alt="Video: My robot fell 176 times in one night, this is how he learns to walk" width="45%"></a>
+  <a href="https://youtu.be/ZptQTxMdi90"><img src="bilder/video_trainingsraum.jpg" alt="Video: 3 centimeters are too high for my robot, now he has a training room" width="45%"></a>
 </p>
 <p align="center">
   <a href="https://youtube.com/shorts/BzE-x8MvPJA"><img src="bilder/short_fusion.jpg" alt="Short: From sketch to real robot" width="22%"></a>
