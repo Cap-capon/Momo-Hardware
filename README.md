@@ -58,6 +58,7 @@ Aufbauanleitung (Deutsch und Englisch), Anschlussbuch und Teileliste liegen im R
 Ohne Strom sackt Momo zusammen. Auf dem Ständer liegt er mit Bauch und Rucksack auf, die Beine hängen frei, und die Füße sind 45 mm über
 dem Boden. So lassen sich die Servos einlernen und Bewegungen testen. Die Ladebuchse bleibt frei. Der Ständer
 ist gedruckt und trägt Momo mit seinen knapp 5 kg, einen längeren Belastungstest gibt es noch nicht.
+Auf MakerWorld: [Ständer für Roboter Momo](https://makerworld.com/de/models/3808408).
 
 - Druck: PETG, 4 Wände, 20 % Gyroid, keine Stützen. Der Boden ist 248 × 240 mm groß, die Säule 246 mm hoch.
 - Schrauben M3: 10 × 14 mm und 2 × 8 mm, dazu 12 Gewindeeinsätze M3 (Ø 4,0 × 5,7 mm) und 6 Gummifüße Ø 12 mm.
@@ -292,6 +293,7 @@ Pictures of all parts are in the German section above.
 Without power, Momo collapses. On the stand he rests on his belly and backpack, his legs hang free and his feet are 45 mm off the ground,
 so you can calibrate the servos and try out movements. The charging port stays accessible. The stand is printed and holds Momo at just
 under 5 kg. We have not done a longer load test yet.
+On MakerWorld: [Stand for robot Momo](https://makerworld.com/en/models/3808408).
 
 - Printing: PETG, 4 walls, 20 % gyroid, no supports. The base is 248 × 240 mm, the column is 246 mm tall.
 - M3 screws: 10 × 14 mm and 2 × 8 mm, plus 12 M3 heat-set inserts (Ø 4.0 × 5.7 mm) and 6 rubber feet, Ø 12 mm.
