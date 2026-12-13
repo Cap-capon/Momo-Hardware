@@ -50,10 +50,14 @@ Aufbauanleitung (Deutsch und Englisch), Anschlussbuch und Teileliste liegen im R
   <img src="bilder/staender_mit_momo.jpg" alt="Momo auf dem Ständer, die Füße hängen frei / Momo on the stand, feet off the ground" width="48%">
   <img src="bilder/staender_teile.jpg" alt="Die Teile vom Ständer / Parts of the stand" width="48%">
 </p>
+<p align="center">
+  <img src="bilder/staender_foto_vorn.jpg" alt="Der gedruckte Ständer / The printed stand" width="40%">
+  <img src="bilder/staender_foto_mit_momo_seite.jpg" alt="Momo sitzt auf dem gedruckten Ständer / Momo sitting on the printed stand" width="40%">
+</p>
 
 Ohne Strom sackt Momo zusammen. Auf dem Ständer liegt er mit Bauch und Rucksack auf, die Beine hängen frei, und die Füße sind 45 mm über
-dem Boden. So lassen sich die Servos einlernen und Bewegungen testen. Die Ladebuchse bleibt frei. Ausgelegt ist er für Momos knapp 5 kg,
-einen Belastungstest gibt es noch nicht.
+dem Boden. So lassen sich die Servos einlernen und Bewegungen testen. Die Ladebuchse bleibt frei. Der Ständer
+ist gedruckt und trägt Momo mit seinen knapp 5 kg, einen längeren Belastungstest gibt es noch nicht.
 
 - Druck: PETG, 4 Wände, 20 % Gyroid, keine Stützen. Der Boden ist 248 × 240 mm groß, die Säule 246 mm hoch.
 - Schrauben M3: 10 × 14 mm und 2 × 8 mm, dazu 12 Gewindeeinsätze M3 (Ø 4,0 × 5,7 mm) und 6 Gummifüße Ø 12 mm.
@@ -286,8 +290,8 @@ Pictures of all parts are in the German section above.
 ### The robot stand
 
 Without power, Momo collapses. On the stand he rests on his belly and backpack, his legs hang free and his feet are 45 mm off the ground,
-so you can calibrate the servos and try out movements. The charging port stays accessible. It is designed for Momo's weight of just under
-5 kg, but we have not load-tested it yet.
+so you can calibrate the servos and try out movements. The charging port stays accessible. The stand is printed and holds Momo at just
+under 5 kg. We have not done a longer load test yet.
 
 - Printing: PETG, 4 walls, 20 % gyroid, no supports. The base is 248 × 240 mm, the column is 246 mm tall.
 - M3 screws: 10 × 14 mm and 2 × 8 mm, plus 12 M3 heat-set inserts (Ø 4.0 × 5.7 mm) and 6 rubber feet, Ø 12 mm.
