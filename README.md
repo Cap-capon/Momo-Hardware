@@ -51,8 +51,9 @@ Aufbauanleitung (Deutsch und Englisch), Anschlussbuch und Teileliste liegen im R
   <img src="bilder/staender_teile.jpg" alt="Die Teile vom Ständer / Parts of the stand" width="48%">
 </p>
 <p align="center">
-  <img src="bilder/staender_foto_vorn.jpg" alt="Der gedruckte Ständer / The printed stand" width="40%">
-  <img src="bilder/staender_foto_mit_momo_seite.jpg" alt="Momo sitzt auf dem gedruckten Ständer / Momo sitting on the printed stand" width="40%">
+  <img src="bilder/staender_foto_schraeg_vorn.jpg" alt="Der gedruckte Ständer / The printed stand" width="31%">
+  <img src="bilder/staender_foto_unterseite.jpg" alt="Unterseite mit Gummifüßen / Underside with rubber feet" width="31%">
+  <img src="bilder/staender_foto_mit_momo_seite.jpg" alt="Momo sitzt auf dem gedruckten Ständer / Momo sitting on the printed stand" width="31%">
 </p>
 
 Ohne Strom sackt Momo zusammen. Auf dem Ständer liegt er mit Bauch und Rucksack auf, die Beine hängen frei, und die Füße sind 45 mm über
