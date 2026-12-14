@@ -18,9 +18,9 @@ Alles auf einmal: **Code → Download ZIP**. Einzelne Teile öffnest du im Ordne
 | Ordner | Inhalt |
 |---|---|
 | `bambu_projekte/` | fertige Platten für Bambu Studio, je Paket ein Projekt; `Momo_alle_Teile.3mf` enthält alle Platten |
-| `stl/` | 95 STL-Dateien nach Paketen, die Zahl vorn im Namen ist die Stückzahl (`4x_leg_spacer.stl` also viermal drucken) |
-| `step/` | 78 STEP-Dateien unserer eigenen und geänderten Teile zum Weiterkonstruieren |
-| `alternativ/` | filigrane Variante vom Elektronikfach im Unterarm, Nachrüstteil für den Ständer v3 |
+| `stl/` | 96 STL-Dateien nach Paketen, die Zahl vorn im Namen ist die Stückzahl (`4x_leg_spacer.stl` also viermal drucken) |
+| `step/` | 79 STEP-Dateien unserer eigenen und geänderten Teile zum Weiterkonstruieren |
+| `alternativ/` | filigrane Variante vom Elektronikfach im Unterarm |
 
 Aufbauanleitung (Deutsch und Englisch), Anschlussbuch und Teileliste liegen im Repo
 [Momo-Dashboard](https://github.com/Cap-capon/Momo-Dashboard/tree/main/anleitung).
@@ -42,7 +42,7 @@ Aufbauanleitung (Deutsch und Englisch), Anschlussbuch und Teileliste liegen im R
 | 4 Kopf | Kopfschale, Deckel, Bodenplatte, Schallwände, Antennen, Blende | PETG-GF weiß, PETG-CF, Antennenkugeln TPU |
 | 5 Schwarze Teile | Schulterjoch, Front mit Akkufach, Jetson-Rahmen, Hände, Finger | PETG-CF schwarz |
 | 6 Prüfstand | Halter und Pendelarme zum Messen der Servos (optional) | PETG |
-| 7 Ständer | Boden, Vorderfuß, Säule, Sattel, drei Distanzplatten | PETG |
+| 7 Ständer | Boden, Vorderfuß, Säule, Sattel, vordere Stütze, drei Distanzplatten | PETG |
 
 ## Der Ständer
 
@@ -51,30 +51,31 @@ Aufbauanleitung (Deutsch und Englisch), Anschlussbuch und Teileliste liegen im R
   <img src="bilder/staender_teile.jpg" alt="Die Teile vom Ständer / Parts of the stand" width="48%">
 </p>
 <p align="center">
-  <img src="bilder/staender_foto_schraeg_vorn.jpg" alt="Erste Fassung v3, gedruckt / First version v3, printed" width="31%">
-  <img src="bilder/staender_foto_unterseite.jpg" alt="Erste Fassung v3, Unterseite mit Gummifüßen / First version v3, underside with rubber feet" width="31%">
-  <img src="bilder/staender_foto_momo_auf_staender.jpg" alt="Momo sitzt auf der ersten Fassung v3 / Momo sitting on the first version v3" width="31%">
+  <img src="bilder/staender_foto_schraeg_vorn.jpg" alt="Der gedruckte Ständer / The printed stand" width="31%">
+  <img src="bilder/staender_foto_unterseite.jpg" alt="Unterseite mit Gummifüßen / Underside with rubber feet" width="31%">
+  <img src="bilder/staender_foto_momo_auf_staender.jpg" alt="Momo sitzt auf dem gedruckten Ständer / Momo sitting on the printed stand" width="31%">
 </p>
-<p align="center">Oben v4, unten Fotos der ersten Fassung v3 / Top: v4, bottom: photos of the first version v3</p>
+<p align="center">Die Fotos zeigen den Druck noch ohne die vordere Stütze / The photos show the print without the front support</p>
 
 Ohne Strom sackt Momo zusammen. Auf dem Ständer liegt er mit Bauch und Rucksack auf, die Beine hängen frei, und die Füße sind 45 mm über
-dem Boden. So lassen sich die Servos einlernen und Bewegungen testen. Die Ladebuchse bleibt frei.
+dem Boden. So lassen sich die Servos einlernen und Bewegungen testen. Die Ladebuchse bleibt frei. Der Ständer
+ist gedruckt und trägt Momo mit seinen knapp 5 kg, einen längeren Belastungstest gibt es noch nicht.
 
-**Version 4 (14.12.2026):** Die erste Fassung war vorne zu weich. Der Boden hat jetzt eine Rippe von der Säule bis zur Vorderkante, und der
-Vorderfuß greift um den Boden und hängt an vier statt zwei Schrauben. Säule, Sattel und Distanzplatten sind gleich geblieben.
-Im Rechenmodell nickt der Ständer bei einem Stoß weniger als halb so weit. Gedruckt ist bisher nur v3, Momo sitzt darauf. v4 ist im CAD geprüft,
-aber noch nicht gedruckt.
+**Neu (14.12.2026): vordere Stütze.** Ohne sie gibt der Sattel vorne nach. Die Stütze steht auf dem Boden, trägt den Sattel vorn und braucht keine
+Schrauben. Im Rechenmodell nickt der Sattel bei einem Stoß nach vorn damit 0,3° statt 2,8°. Sie ist im CAD geprüft, aber noch nicht gedruckt.
+Alle anderen Teile sind unverändert. Wer den Ständer schon hat, druckt nur die letzte Platte aus dem Projekt von Paket 7 nach.
 
 Auf MakerWorld: [Ständer für Roboter Momo](https://makerworld.com/de/models/3808408).
 
 - Druck: PETG, 4 Wände, 20 % Gyroid, keine Stützen. Der Boden ist 248 × 240 mm groß, die Säule 246 mm hoch.
-- Schrauben M3: 14 × 14 mm, dazu 14 Gewindeeinsätze M3 (Ø 4,0 × 5,7 mm) und 6 Gummifüße Ø 12 mm.
-- Einsätze: 6 hinten in den Sattel, 4 von unten in die Säule, 4 von unten in den Vorderfuß.
-- Zusammenbau: Vorderfuß von oben auf die Vorderkante vom Boden setzen und von unten verschrauben (4 × M3 × 14), Säule von unten auf den Boden (4 × M3 × 14), Sattel von hinten durch die
+- Schrauben M3: 10 × 14 mm und 2 × 8 mm, dazu 12 Gewindeeinsätze M3 (Ø 4,0 × 5,7 mm) und 6 Gummifüße Ø 12 mm.
+- Einsätze: 6 hinten in den Sattel, 4 von unten in die Säule, 2 von unten in den Vorderfuß.
+- Zusammenbau: Vorderfuß von unten an den Boden (2 × M3 × 8), Säule von unten auf den Boden (4 × M3 × 14), Sattel von hinten durch die
   Säule (6 × M3 × 14), zuletzt die Gummifüße. Momo von vorn auf den Sattel setzen.
-- Jede Distanzplatte zwischen Boden und Säule hebt Momo um 10 mm. Die vier Schrauben dort sind dann 25, 35 oder 45 mm lang.
-- Schon v3 gedruckt? In `alternativ/staender_nachruesten_v3/` liegt ein einzelnes Teil, das unter die Säule kommt und den Boden versteift. Dafür
-  die vier Schrauben an der Säule gegen M3 × 25 tauschen. Momo hängt damit 10 mm höher.
+- Vordere Stütze: vor der Montage vom Sattel auf den Mittelsteg setzen, die Lippen greifen in die vorderen Fenster vom Boden. Der Sattel liegt dann zwischen den
+  Wangen. Zum Nachrüsten den Sattel kurz abschrauben.
+- Jede Distanzplatte zwischen Boden und Säule hebt Momo um 10 mm. Die vier Schrauben dort sind dann 25, 35 oder 45 mm lang. Die vordere Stütze passt
+  nur ohne Distanzplatten.
 
 ## Drucken
 
@@ -275,9 +276,9 @@ Everything at once: **Code → Download ZIP**. For single parts, open the `stl/`
 | Folder | Contents |
 |---|---|
 | `bambu_projekte/` | ready-made plates for Bambu Studio, one project per package; `Momo_alle_Teile.3mf` has all plates |
-| `stl/` | 95 STL files by package, the number in front is the quantity (print `4x_leg_spacer.stl` four times) |
-| `step/` | 78 STEP files of our own and modified parts |
-| `alternativ/` | a lighter version of the electronics bay in the forearm, upgrade part for stand v3 |
+| `stl/` | 96 STL files by package, the number in front is the quantity (print `4x_leg_spacer.stl` four times) |
+| `step/` | 79 STEP files of our own and modified parts |
+| `alternativ/` | a lighter version of the electronics bay in the forearm |
 
 Assembly guide (English and German), wiring book (German) and parts list are in
 [Momo-Dashboard](https://github.com/Cap-capon/Momo-Dashboard/tree/main/anleitung).
@@ -295,27 +296,29 @@ Pictures of all parts are in the German section above.
 | 4 Head | head shell, lid, base plate, baffles, antennas, bezel | PETG-GF white, PETG-CF, TPU antenna balls |
 | 5 Black parts | shoulder yoke, front with battery bay, Jetson frame, hands, fingers | PETG-CF black |
 | 6 Servo test rig | holders and pendulum arms for measuring the servos (optional) | PETG |
-| 7 Robot stand | base, front foot, column, saddle, three spacer plates | PETG |
+| 7 Robot stand | base, front foot, column, saddle, front support, three spacer plates | PETG |
 
 ### The robot stand
 
 Without power, Momo collapses. On the stand he rests on his belly and backpack, his legs hang free and his feet are 45 mm off the ground,
-so you can calibrate the servos and try out movements. The charging port stays accessible.
+so you can calibrate the servos and try out movements. The charging port stays accessible. The stand is printed and holds Momo at just
+under 5 kg. We have not done a longer load test yet.
 
-**Version 4 (14 Dec 2026):** The first version was too soft at the front. The base now has a rib from the column to the front edge, and the front foot
-wraps around the base and is held by four screws instead of two. Column, saddle and spacer plates are unchanged. In the simulation, a push
-tilts the stand less than half as far. Only v3 has been printed so far, and Momo sits on it. v4 is checked in CAD but not printed yet.
+**New (14 Dec 2026): front support.** Without it, the saddle gives way at the front. The support stands on the base, carries the front of the saddle and
+needs no screws. In the simulation, a push to the front now tilts the saddle by 0.3° instead of 2.8°. It is checked in CAD but not printed yet.
+All other parts are unchanged. If you already have the stand, just print the last plate of the package 7 project.
 
 On MakerWorld: [Stand for robot Momo](https://makerworld.com/en/models/3808408).
 
 - Printing: PETG, 4 walls, 20 % gyroid, no supports. The base is 248 × 240 mm, the column is 246 mm tall.
-- M3 screws: 14 × 14 mm, plus 14 M3 heat-set inserts (Ø 4.0 × 5.7 mm) and 6 rubber feet, Ø 12 mm.
-- Inserts: 6 into the back of the saddle, 4 into the column from below, 4 into the front foot from below.
-- Assembly: front foot onto the front edge of the base, screwed from below (4 × M3 × 14), column to base from below (4 × M3 × 14), saddle from behind through the column
+- M3 screws: 10 × 14 mm and 2 × 8 mm, plus 12 M3 heat-set inserts (Ø 4.0 × 5.7 mm) and 6 rubber feet, Ø 12 mm.
+- Inserts: 6 into the back of the saddle, 4 into the column from below, 2 into the front foot from below.
+- Assembly: front foot to base from below (2 × M3 × 8), column to base from below (4 × M3 × 14), saddle from behind through the column
   (6 × M3 × 14), then the rubber feet. Place Momo on the saddle from the front.
-- Each spacer plate between base and column raises Momo by 10 mm. The four screws there then need to be 25, 35 or 45 mm long.
-- Already printed v3? `alternativ/staender_nachruesten_v3/` has a single part that goes under the column and stiffens the base. Swap the four
-  column screws for M3 × 25. Momo then hangs 10 mm higher.
+- Front support: place it on the centre bar before you mount the saddle, the lips go into the front windows of the base. The saddle then sits between its
+  cheeks. To add it later, unscrew the saddle for a moment.
+- Each spacer plate between base and column raises Momo by 10 mm. The four screws there then need to be 25, 35 or 45 mm long. The front support only fits
+  without spacer plates.
 
 ### Printing
 
