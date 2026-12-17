@@ -142,7 +142,7 @@ Momo ist ein laufendes Projekt, kein fertiger Bausatz.
 
 - Komplett zusammengebaut: Beine, Rumpf, Hals, Kopf mit Gesicht, Kamera und Mikrofonen, Antennen, zwei Arme mit Greifern.
 - In Betrieb: Gehirn-Software mit Dashboard (Hören, Sprechen, Sehen, Gedächtnis), Gesicht, Rückenmark.
-- Laufen: Die Laufpolicy für Momo wird im digitalen Zwilling trainiert (Repo [Momo-Studio](https://github.com/Cap-capon/Momo-Studio)). Am Roboter läuft Momo noch nicht; die Gelenke werden gerade eingerichtet.
+- Laufen: Die Laufpolicy für Momo wird im digitalen Zwilling trainiert (Repo [Momo-Studio](https://github.com/Cap-capon/Momo-Studio)). Die Gelenke sind eingerichtet, ein erstes Stehmodell wird am Roboter getestet. Laufen ist am Roboter noch gesperrt.
 - Greifen: mechanisch fertig, Software folgt.
 - Studio und Training werden laufend weiterentwickelt; die Repositories werden aus dem Projekt neu erzeugt.
 
@@ -243,7 +243,9 @@ Laufen auf dem echten Roboter. Wie es abläuft, steht in [`CONTRIBUTING.md`](CON
 ### Datenschutz
 
 Gedächtnis, Gesichter, Stimmabdrücke und Protokolle bleiben auf dem Roboter (`/opt/momo/…`) und gehören nicht in dieses Repository.
-Momo merkt sich etwas über Menschen nur mit deren Erlaubnis, im Gäste-Modus gar nichts. Die Prüfsuite nutzt erfundene Namen.
+Momo merkt sich etwas über Menschen nur mit deren Erlaubnis, im Gäste-Modus gar nichts. Ein neu eingerichteter Momo kennt
+niemanden, keinen Ort und keinen Erbauer; er lernt alles selbst. Unter Einstellungen → Erweitert lässt sich sein ganzes Gedächtnis
+löschen (Haken setzen, Knopf drücken, LÖSCHEN oder ERASE eintippen). Die Prüfsuite nutzt erfundene Namen.
 
 ### Sicherheit
 
@@ -382,7 +384,7 @@ Momo is a work in progress, not a finished kit.
 
 - Fully assembled: legs, body, neck, head with face, camera and microphones, antennas, two arms with grippers.
 - Running: brain software with dashboard (listening, speaking, vision, memory), face, spine.
-- Walking: Momo's own walking policy is trained in the digital twin (repo [Momo-Studio](https://github.com/Cap-capon/Momo-Studio)). Momo does not walk on the real robot yet; the joints are being calibrated.
+- Walking: Momo's own walking policy is trained in the digital twin (repo [Momo-Studio](https://github.com/Cap-capon/Momo-Studio)). The joints are calibrated and a first standing model is being tested on the robot. Walking is still disabled on the robot.
 - Grasping: mechanics done, software to follow.
 - Studio and training are under active development; the repositories are regenerated from the project.
 
@@ -451,7 +453,9 @@ How it works is in [`CONTRIBUTING.md`](CONTRIBUTING.md).
 ### Privacy
 
 Memory, faces, voice prints and logs stay on the robot (`/opt/momo/…`) and do not belong in this repository. Momo only remembers
-things about people with their consent, and nothing at all in guest mode. The test suite uses made-up names.
+things about people with their consent, and nothing at all in guest mode. A freshly set up Momo knows nobody, no place and no
+builder; he learns everything himself. Settings → Erweitert (advanced) erases his whole memory (tick the box, press the button,
+type LÖSCHEN or ERASE). The test suite uses made-up names.
 
 ### Safety
 
