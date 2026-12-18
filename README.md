@@ -227,9 +227,9 @@ Ordner [`anleitung/`](https://github.com/Cap-capon/Momo-Dashboard/tree/main/anle
 
 | Datei | Inhalt |
 |---|---|
-| `Momo_Aufbauanleitung_DE_v1.6.pdf` | 38 bebilderte Schritte, Schrauben, Einsätze, Werkzeug und Anschlüsse je Schritt, Prüfung vor dem ersten Einschalten |
-| `Momo_Assembly_Guide_EN_v1.6.pdf` | dieselbe Anleitung auf Englisch |
-| `Momo_Bau-und-Anschlussbuch_DE_v1.6.pdf` | zusätzlich Kabel- und Anschlussplan Pin für Pin, Software, Servo-Konfiguration, Inbetriebnahme |
+| `Momo_Aufbauanleitung_DE_v1.9.pdf` | 38 bebilderte Schritte, Schrauben, Einsätze, Werkzeug und Anschlüsse je Schritt, Prüfung vor dem ersten Einschalten |
+| `Momo_Assembly_Guide_EN_v1.9.pdf` | dieselbe Anleitung auf Englisch |
+| `Momo_Bau-und-Anschlussbuch_DE_v1.9.pdf` | zusätzlich Kabel- und Anschlussplan Pin für Pin, Software, Servo-Konfiguration, Inbetriebnahme |
 | `Momo_Teileliste_DE-EN.pdf` / `.csv` | alle Kaufteile, Deutsch und Englisch |
 
 Der Kabelplan ist der des ersten Momo und als Beispiel gedacht.
